@@ -18,7 +18,7 @@
   },
   "dependencies": {
     "@typescript-eslint/parser": "8.74.0",
-    "eslint-config-prettier": "10.1.8",
+    "eslint-config-prettier": "10.1.9",
     "eslint-plugin-unicorn": "79.0.0",
     "globals": "17.14.0",
     "neostandard": "0.14.1",
