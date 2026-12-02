@@ -426,6 +426,24 @@ async function main(cleanups) {
       shouldError: true,
       rules: ["unicorn/no-unnecessary-string-trim"],
     },
+    {
+      name: "prefer-options-parameter: optional positional parameters before an options object are an error (a rule added by the unicorn resync)",
+      code: "export function f(a: string, b?: number, c?: number, options?: { d: number }) { return [a, b, c, options]; }",
+      shouldError: true,
+      rules: ["unicorn/prefer-options-parameter"],
+    },
+    {
+      name: "prefer-regexp-exec: String#match() with a non-global regex is an error (a rule added by the unicorn resync)",
+      code: "export const a = 'abc'.match(/b/);",
+      shouldError: true,
+      rules: ["unicorn/prefer-regexp-exec"],
+    },
+    {
+      name: "require-spread-parentheses: an unparenthesized conditional spread argument is an error (a rule added by the unicorn resync)",
+      code: "export const a = Math.max(...true ? [1] : [2]);",
+      shouldError: true,
+      rules: ["unicorn/require-spread-parentheses"],
+    },
   ];
 
   // Create temp files under src/ so they match the TypeScript config.
