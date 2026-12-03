@@ -30,7 +30,7 @@
   "peerDependencies": {
     "eslint": "^10.4.0"
   },
-  "packageManager": "pnpm@12.25.0",
+  "packageManager": "pnpm@12.25.1",
   "scripts": {
     "test": "node evaluate-messages.test.mjs && node --experimental-vm-modules test.mjs"
   }
